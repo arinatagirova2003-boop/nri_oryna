@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Особиста сторінка Орини Тагірової — студентки та гравчині настільних рольових ігор.">
+  <title>Oryna Tahirova — особиста сторінка</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="theme-light">
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand"><span class="dice">&#9860;</span> Oryna Tahirova</div>
+      <nav class="main-nav" aria-label="Головне меню">
+        <a href="index.html" class="active">Головна</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="project.html">Улюблений проєкт</a>
+      </nav>
+      <div class="theme-switch" role="group" aria-label="Перемикач теми оформлення">
+        <button type="button" data-theme="light" onclick="setTheme('light')">&#9788; Таверна</button>
+        <button type="button" data-theme="dark" onclick="setTheme('dark')">&#9790; Підземелля</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>Oryna Tahirova</h1>
+      <p class="subtitle">Студентка, гравчиня настільних рольових ігор та авторка персонажів</p>
+      <p class="email-line">
+        &#9993; <a href="mailto:Oryna.Tahirova@infiz.khpi.edu.ua">Oryna.Tahirova@infiz.khpi.edu.ua</a>
+      </p>
+    </section>
+
+    <div class="container">
+
+      <!-- 3 слова -->
+      <section class="section" id="about">
+        <h2>Три слова про мене</h2>
+        <p>Якби мене описували як персонажа за ігровим столом, на аркуші стояло б ось це:</p>
+        <div class="word-tags">
+          <span>Допитлива</span>
+          <span>Творча</span>
+          <span>Наполеглива</span>
+        </div>
+      </section>
+
+      <!-- Таблиця предметів -->
+      <section class="section" id="subjects">
+        <h2>Предмети минулого семестру</h2>
+        <p>Мій «список вивчених заклинань» за попередній семестр — предмети, викладачі та оцінки.</p>
+        <div class="table-scroll">
+          <table class="subjects">
+            <caption>Підсумки минулого семестру</caption>
+            <thead>
+              <tr>
+                <th scope="col">Предмет</th>
+                <th scope="col">Викладач</th>
+                <th scope="col">Оцінка</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Організація баз даних</td>
+                <td>Мартиненко Г.Ю.</td>
+                <td class="grade">A (99)</td>
+              </tr>
+              <tr>
+                <td>Програмування GUI</td>
+                <td>Дашкевич А.О.</td>
+                <td class="grade">A (99)</td>
+              </tr>
+              <tr>
+                <td>Програмування комп'ютерної графіки</td>
+                <td>Сенько А.В.</td>
+                <td class="grade">A (90)</td>
+              </tr>
+              <tr>
+                <td>Технології програмування</td>
+                <td>Шаповалова М.І.</td>
+                <td class="grade">A (90)</td>
+              </tr>
+              <tr>
+                <td>Іноземна мова</td>
+                <td>Ларченко В.В.</td>
+                <td class="grade">A (100)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Фільми -->
+      <section class="section" id="films">
+        <h2>П'ять улюблених серіалів</h2>
+        <p>Історії, до яких я повертаюся — від похмурого фентезі до драми:</p>
+        <ul class="films">
+          <li><a href="https://www.imdb.com/title/tt0460681/" target="_blank" rel="noopener">Supernatural</a> <span class="note">— брати, демони та сімейний бізнес</span></li>
+          <li><a href="https://www.imdb.com/title/tt1190634/" target="_blank" rel="noopener">The Boys</a> <span class="note">— супергерої з темного боку</span></li>
+          <li><a href="https://www.imdb.com/title/tt8740790/" target="_blank" rel="noopener">Bridgerton</a> <span class="note">— історична романтична драма</span></li>
+          <li><a href="https://www.imdb.com/title/tt1520211/" target="_blank" rel="noopener">The Walking Dead</a> <span class="note">— виживання у світі після апокаліпсису</span></li>
+          <li><a href="https://www.imdb.com/title/tt1567432/" target="_blank" rel="noopener">Teen Wolf</a> <span class="note">— перевертні та підліткова містика</span></li>
+        </ul>
+      </section>
+
+      <!-- Настрої -->
+      <section class="section" id="moods">
+        <h2>Я у трьох настроях</h2>
+        <p>Три кадри — три різні стани: радість, смуток і теперішній момент.</p>
+        <div class="moods">
+          <figure class="mood-card">
+            <img src="img/moods/mood-happy.png" alt="Орина у щасливому настрої — тепле сонячне світло, усмішка">
+            <figcaption class="mood-label">&#9728; Щаслива</figcaption>
+          </figure>
+          <figure class="mood-card">
+            <img src="img/moods/mood-sad.png" alt="Орина у сумному, задумливому настрої біля вікна з дощем">
+            <figcaption class="mood-label">&#9730; Сумна</figcaption>
+          </figure>
+          <figure class="mood-card">
+            <img src="img/moods/mood-now.png" alt="Орина зараз — нічне місто, неонове світло">
+            <figcaption class="mood-label">&#9728; Зараз</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Цитата -->
+      <section class="section" id="quote">
+        <h2>Улюблена цитата</h2>
+        <blockquote class="quote">
+          &laquo;Не всі, хто блукають, заблукали.&raquo;
+          <span class="author">— Дж. Р. Р. Толкін, «Володар Перснів»</span>
+        </blockquote>
+      </section>
+
+      <!-- Місто + карта -->
+      <section class="section city-fact" id="city">
+        <h2>Моє місто: Кропивницький</h2>
+        <p>
+          Я з Кропивницького — міста майже в самому серці країни. Цікавий факт: географічний
+          центр України розташований неподалік, біля села Добровеличківка у Кіровоградській
+          області, центром якої і є Кропивницький. Цю точку офіційно визначив у 1989 році
+          географ Олександр Шевченко, а у 2002 році там встановили триметрову стелу з гербом
+          України. Колись місто було головним торговим вузлом півдня — на ярмарки сюди з'їжджалися
+          купці аж із Криму, Молдови та Туреччини. А ще тут зародився український професійний
+          театр — «Театр корифеїв».
+        </p>
+        <div class="map-wrap">
+          <iframe
+            title="Google карта: Кропивницький"
+            src="https://www.google.com/maps?q=Кропивницький,Україна&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Oryna Tahirova &middot; Особиста сторінка &middot; HTML / CSS / JavaScript</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Галерея персонажів настільних рольових ігор — слайд-шоу артів Орини Тагірової.">
+  <title>Галерея персонажів — Oryna Tahirova</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="theme-light">
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand"><span class="dice">&#9860;</span> Oryna Tahirova</div>
+      <nav class="main-nav" aria-label="Головне меню">
+        <a href="index.html">Головна</a>
+        <a href="gallery.html" class="active">Галерея</a>
+        <a href="project.html">Улюблений проєкт</a>
+      </nav>
+      <div class="theme-switch" role="group" aria-label="Перемикач теми оформлення">
+        <button type="button" data-theme="light" onclick="setTheme('light')">&#9788; Таверна</button>
+        <button type="button" data-theme="dark" onclick="setTheme('dark')">&#9790; Підземелля</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>Галерея персонажів</h1>
+      <p class="subtitle">Герої моїх рольових кампаній з різних світів та систем</p>
+    </section>
+
+    <div class="container">
+      <section class="section">
+        <h2>Слайд-шоу</h2>
+        <p>
+          Це персонажі, яких я грала або створювала для різних настільних рольових ігор —
+          від класичного фентезі до дизельпанку. Перегортайте стрілками або крапками
+          внизу; слайди йдуть по колу й змінюються автоматично.
+        </p>
+
+        <div class="slideshow" aria-label="Слайд-шоу персонажів">
+          <div class="slide-frame">
+            <button class="slide-btn prev" type="button" onclick="changeSlide(-1)" aria-label="Попередній слайд">&#10094;</button>
+            <button class="slide-btn next" type="button" onclick="changeSlide(1)" aria-label="Наступний слайд">&#10095;</button>
+
+            <figure class="slide is-active">
+              <img src="img/gallery/char-1.png" alt="Світловолоса героїня з довгою косою у вінтажному пальті">
+              <figcaption class="caption">Світловолоса мандрівниця</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="img/gallery/char-2.png" alt="Темний ельф-фехтувальник у чорному вбранні зі шпагою">
+              <figcaption class="caption">Темний ельф-дуелянт</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="img/gallery/char-4.png" alt="Героїня у темно-червоній сукні на балу під люстрами">
+              <figcaption class="caption">Леді у червоному на балу</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="img/gallery/char-5.png" alt="Героїня у військовому однострої при яскравому світлі">
+              <figcaption class="caption">Офіцерка у строї</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="img/gallery/char-6.png" alt="Світловолоса героїня в чорній сукні під люстрами на балу">
+              <figcaption class="caption">Гостя балу</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="img/gallery/char-7.png" alt="Друїдка з сяйливими очима та посохом, у плащі із сузір'ями">
+              <figcaption class="caption">Друїдка кола зірок</figcaption>
+            </figure>
+          </div>
+
+          <div class="slide-dots" role="group" aria-label="Перехід до слайда">
+            <button type="button" class="active" onclick="goToSlide(0)" aria-label="Слайд 1"></button>
+            <button type="button" onclick="goToSlide(1)" aria-label="Слайд 2"></button>
+            <button type="button" onclick="goToSlide(2)" aria-label="Слайд 3"></button>
+            <button type="button" onclick="goToSlide(3)" aria-label="Слайд 4"></button>
+            <button type="button" onclick="goToSlide(4)" aria-label="Слайд 5"></button>
+            <button type="button" onclick="goToSlide(5)" aria-label="Слайд 6"></button>
+          </div>
+          <p class="slide-counter" id="slide-counter">1 / 6</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Oryna Tahirova &middot; Галерея персонажів &middot; HTML / CSS / JavaScript</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Улюблений проєкт — настільні рольові ігри. Інтерактивна 3D-модель двадцятигранного кубика d20.">
+  <title>Улюблений проєкт — Oryna Tahirova</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="theme-light">
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand"><span class="dice">&#9860;</span> Oryna Tahirova</div>
+      <nav class="main-nav" aria-label="Головне меню">
+        <a href="index.html">Головна</a>
+        <a href="gallery.html">Галерея</a>
+        <a href="project.html" class="active">Улюблений проєкт</a>
+      </nav>
+      <div class="theme-switch" role="group" aria-label="Перемикач теми оформлення">
+        <button type="button" data-theme="light" onclick="setTheme('light')">&#9788; Таверна</button>
+        <button type="button" data-theme="dark" onclick="setTheme('dark')">&#9790; Підземелля</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>Улюблений проєкт: НРІ</h1>
+      <p class="subtitle">Настільні рольові ігри — і символ, що об'єднує їх усі</p>
+    </section>
+
+    <div class="container">
+      <section class="section">
+        <h2>Чому саме настільні рольові ігри</h2>
+        <p class="project-intro">
+          Мій улюблений «проєкт» — це не один застосунок, а ціле захоплення: настільні
+          рольові ігри. Я граю в різні системи й створюю персонажів для різних світів —
+          від класичного фентезі до похмурого дизельпанку (їх можна побачити у
+          <a href="gallery.html">галереї</a>). У кожній грі ти разом із друзями вигадуєш
+          історію, ухвалюєш рішення за свого героя, а доля кожної дії вирішується одним
+          кидком кубика.
+        </p>
+        <p class="project-intro">
+          І саме кубик d20 — двадцятигранник — став головним символом усього хобі.
+          Тож для цієї сторінки я обрала його інтерактивну 3D-модель: її можна
+          обертати, наближати й роздивитися з усіх боків.
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>3D-модель: кубик d20</h2>
+        <p>Покрутіть модель мишею (на телефоні — пальцем), щоб роздивитися двадцятигранник:</p>
+        <div class="model-wrap">
+          <iframe
+            title="3D-модель двадцятигранного кубика d20"
+            src="https://sketchfab.com/models/3b44541db43e4e979efec290ec706cbc/embed?autospin=0.5&autostart=1&ui_theme=dark"
+            allow="autoplay; fullscreen; xr-spatial-tracking"
+            allowfullscreen
+            loading="lazy"></iframe>
+        </div>
+        <p style="margin-top:14px; font-size:0.95rem;">
+          Модель: <a href="https://sketchfab.com/3d-models/d20-dice-w20-wurfel-3d-model-free-3b44541db43e4e979efec290ec706cbc" target="_blank" rel="noopener">«D20 Dice» від VertexDon</a>
+          на Sketchfab (ліцензія Creative Commons Attribution-ShareAlike).
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Oryna Tahirova &middot; Улюблений проєкт &middot; HTML / CSS / JavaScript</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
