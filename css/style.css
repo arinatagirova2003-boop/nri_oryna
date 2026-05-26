@@ -1,13 +1,6 @@
-/* =========================================================
-   Oryna Tahirova — особиста сторінка
-   Тема: настільні рольові ігри (НРІ)
-   Дві теми оформлення: світла «таверна» / темна «підземелля»
-   ========================================================= */
 
-/* ---------- Шрифти ---------- */
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=MedievalSharp&display=swap');
 
-/* ---------- Скидання ---------- */
 * {
   margin: 0;
   padding: 0;
@@ -18,12 +11,6 @@ html {
   scroll-behavior: smooth;
 }
 
-/* =========================================================
-   ЗМІННІ ТЕМ
-   Тема перемикається класом на <body>: .theme-light / .theme-dark
-   ========================================================= */
-
-/* --- Світла тема: «Таверна» --- */
 body.theme-light {
   --bg-page: #efe3c8;
   --bg-surface: #faf3e0;
@@ -49,7 +36,6 @@ body.theme-light {
   --font-body: 'EB Garamond', serif;
 }
 
-/* --- Темна тема: «Підземелля» --- */
 body.theme-dark {
   --bg-page: #15131f;
   --bg-surface: #211d30;
@@ -75,10 +61,6 @@ body.theme-dark {
   --font-body: 'EB Garamond', serif;
 }
 
-/* =========================================================
-   ЗАГАЛЬНІ СТИЛІ (керуються змінними теми)
-   ========================================================= */
-
 body {
   font-family: var(--font-body);
   font-size: 19px;
@@ -98,7 +80,6 @@ body {
   padding: 0 16px;
 }
 
-/* ---------- Заголовки ---------- */
 h1, h2, h3 {
   font-family: var(--font-display);
   color: var(--text-heading);
@@ -120,7 +101,6 @@ a {
 }
 a:hover { color: var(--link-hover); border-color: var(--link-hover); }
 
-/* ---------- Шапка / навігація ---------- */
 .site-header {
   background-color: var(--bg-surface);
   border-bottom: 3px double var(--border-strong);
@@ -202,7 +182,6 @@ a:hover { color: var(--link-hover); border-color: var(--link-hover); }
   font-weight: 600;
 }
 
-/* ---------- Hero ---------- */
 .hero {
   text-align: center;
   padding: 56px 16px 40px;
@@ -219,7 +198,6 @@ a:hover { color: var(--link-hover); border-color: var(--link-hover); }
   font-size: 1rem;
 }
 
-/* ---------- Секції / «картки пергаменту» ---------- */
 .section {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-col);
@@ -235,7 +213,6 @@ a:hover { color: var(--link-hover); border-color: var(--link-hover); }
   display: inline-block;
 }
 
-/* ---------- Таблиця предметів ---------- */
 table.subjects {
   width: 100%;
   border-collapse: collapse;
@@ -277,7 +254,6 @@ table.subjects td.grade {
   font-family: var(--font-display);
 }
 
-/* ---------- Списки фільмів ---------- */
 ul.films {
   list-style: none;
 }
@@ -292,7 +268,6 @@ ul.films li {
 ul.films li:hover { transform: translateX(6px); }
 ul.films li .note { color: var(--text-soft); font-size: 0.9rem; font-style: italic; }
 
-/* ---------- Теги «3 слова» ---------- */
 .word-tags {
   display: flex;
   flex-wrap: wrap;
@@ -309,7 +284,6 @@ ul.films li .note { color: var(--text-soft); font-size: 0.9rem; font-style: ital
   box-shadow: 0 2px 6px var(--shadow-col);
 }
 
-/* ---------- Настрої (3 картинки) ---------- */
 .moods {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -336,7 +310,6 @@ ul.films li .note { color: var(--text-soft); font-size: 0.9rem; font-style: ital
   color: var(--text-heading);
 }
 
-/* ---------- Цитата ---------- */
 blockquote.quote {
   font-family: var(--font-body);
   font-style: italic;
@@ -358,7 +331,6 @@ blockquote.quote .author {
   color: var(--text-soft);
 }
 
-/* ---------- Факт про місто + карта ---------- */
 .city-fact p { font-size: 1.1rem; }
 .map-wrap {
   margin-top: 18px;
@@ -374,7 +346,6 @@ blockquote.quote .author {
   display: block;
 }
 
-/* ---------- Слайд-шоу ---------- */
 .slideshow {
   position: relative;
   max-width: 640px;
@@ -460,7 +431,6 @@ blockquote.quote .author {
   margin-top: 8px;
 }
 
-/* ---------- Сторінка проєкту: 3D ---------- */
 .model-wrap {
   margin-top: 18px;
   border: 4px solid var(--border-strong);
@@ -477,7 +447,6 @@ blockquote.quote .author {
 }
 .project-intro { font-size: 1.1rem; }
 
-/* ---------- Підвал ---------- */
 .site-footer {
   text-align: center;
   padding: 30px 16px;
@@ -489,11 +458,6 @@ blockquote.quote .author {
   transition: background-color 0.4s ease;
 }
 
-/* =========================================================
-   АДАПТИВНІСТЬ
-   ========================================================= */
-
-/* Планшет */
 @media (max-width: 820px) {
   body { font-size: 18px; }
   h1 { font-size: 2.2rem; }
@@ -504,7 +468,6 @@ blockquote.quote .author {
   .moods { gap: 12px; }
 }
 
-/* Телефон */
 @media (max-width: 540px) {
   body { font-size: 17px; }
   h1 { font-size: 1.8rem; }
@@ -518,11 +481,9 @@ blockquote.quote .author {
 
   .section { padding: 20px 16px; }
 
-  /* Настрої — в один стовпець */
   .moods { grid-template-columns: 1fr; }
   .mood-card img { aspect-ratio: 4 / 3; }
 
-  /* Таблиця: дозволяємо горизонтальну прокрутку через обгортку */
   .table-scroll { overflow-x: auto; }
   table.subjects { font-size: 0.95rem; min-width: 460px; }
 
